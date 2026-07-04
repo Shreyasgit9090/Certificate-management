@@ -1,83 +1,63 @@
-# Certifusion - Decentralized Certificate Generation & Verification System
- A blockchain-based system for secure, tamper-proof certificate generation and verification using Ethereum and IPFS.
-
+# SmartCert // Decentralized Credential Vault
+A blockchain-integrated infrastructure for secure, tamper-proof document hash generation and real-time attestation audits using Ethereum ledger states.
 
 ## Overview
-Certifusion is a decentralized certificate generation and verification system designed to ensure authenticity, security, and trust in digital documents. The system leverages blockchain technology and IPFS to prevent fraud, tampering, and reliance on centralized authorities.
+SmartCert is a decentralized credential vault engineered to guarantee the absolute authenticity, immutable recording, and public verification of digital certifications. By leveraging localized smart contract states, the platform mitigates document fraud, prevents arbitrary data alteration, and removes reliance on centralized third-party clearinghouses.
 
-This project was developed as a major academic project, focusing on building a real-world system with strong emphasis on architecture, research, and implementation.
-
+This project was engineered as a major academic capstone project, with a core design focus placed on high-performance localized Web3 state control, resilient transaction exception handling, and custom web integration architectures.
 
 ## My Contribution
-
-* Designed system architecture and workflow
-* Implemented core development logic across frontend and backend
-* Researched blockchain, IPFS, and decentralized verification models
-* Developed documentation and presentation (PPT)
+* Formulated the end-to-end cryptographic asset-hashing and state attestation system workflow.
+* Authored the core development scripts bridging React component lifecycles to local Hardhat nodes.
+* Researched dynamic EVM network migration controls, programmatic chain switching, and Web3 exception states.
+* Conducted system integration debugging, environment setup documentation, and portfolio assets creation.
 
 ## Key Features
-
-* Tamper-proof certificate generation
-* Blockchain-based verification system
-* Decentralized storage using IPFS
-* Secure and transparent validation process
-* Web-based interface for issuing and verifying certificates
-
+* Cryptographically secured SHA-256 asset hash generation engine.
+* Real-time decentralized ledger attestation and transaction confirmation.
+* Live status checks tracking active, unissued, and securely revoked parameters.
+* Modern web interfaces featuring embedded pure CSS node monitors and cryptographic status tracking.
+* Resilient multi-tab wallet network sync providing zero-fault fallback states.
 
 ## System Architecture
-
 ```text
-User → Frontend → Backend → Smart Contract (Ethereum)
-                             ↓
-                          IPFS Storage
-```
+User → React UI Client → Client-Side Provider → Smart Contract (Hardhat Localhost)
+                                                      ↓
+                                            State Attestation Storage
 
-* Frontend handles user interaction
-* Backend processes certificate requests
-* Smart contracts manage verification logic
-* IPFS stores certificate data securely
+React UI handles form state processing, cryptographic hash extraction, and user navigation.
 
+Client-side blockchain abstraction adapters format payload arrays and manage Web3 communication hooks.
 
-## Tech Stack
-* Frontend: HTML, CSS, JavaScript, React.js
-* Backend: Node.js, Express.js
-* Database: MongoDB
-* Blockchain: Ethereum, Solidity
-* Tools: Truffle, Hardhat, Ganache
-* Storage: IPFS, Pinata
-* Wallet: MetaMask
+Deployed smart contracts strictly police the underlying credential validity and revocation state records.
 
+Tech Stack
+Frontend UI Layer: HTML5, CSS3 Grid/Flexbox, JavaScript (ES6+), React.js, React Router
 
+Blockchain Ecosystem: Solidity (Smart Contracts), Hardhat Development Suite, Ethers.js (v6)
 
-## Applications
-* Educational institutions issuing digital certificates
-* Employers verifying candidate credentials
-* Government issuing official documents
-* Industries validating certifications
+Wallet Management: MetaMask Extensible Web3 Extension Integration
 
+Styling Paradigms: Responsive glassmorphic layout wrappers, keyframe-driven UI automation engines
 
+Applications
+University registries issuing tamper-proof academic degree attestations.
 
-## Challenges Faced
-* Understanding and integrating blockchain concepts
-* Managing communication between frontend, backend, and smart contracts
-* Designing a secure and scalable verification workflow
+Professional certification providers automating instant workforce compliance checks.
 
+Legal frameworks validating persistent digital document hashes.
 
-## What I Learned
-* End-to-end system design and architecture
-* Blockchain fundamentals and smart contract interaction
-* Importance of secure and tamper-proof systems
-* Real-world problem solving through technology
+Enterprise human resources departments optimizing automated candidate vetting streams.
 
-##  Future Improvements
-* Improve scalability and performance
-* Add role-based authentication
-* Enhance  UI/UX
-* Expand support for multiple certificate formats
+Future Improvements
+Incorporate role-based client administrative profiles to support organizational access levels.
+
+Implement cross-chain cross-attestation features to accommodate arbitrary Layer-2 testnets.
+
+Build out programmatic bulk CSV parsing tools to process massive batches of asset hashes simultaneously.
 
 ## Demo
 
-<img width="1919" height="899" alt="image" src="https://github.com/user-attachments/assets/d63199ae-ecf6-4c8c-b005-0ae61033f8c4" />
+![SmartCert Dashboard](./client/assets/dashboard.png)
 
-## Live Demo
-https://certifusion.vercel.app
+
