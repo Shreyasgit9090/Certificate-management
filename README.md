@@ -58,6 +58,6 @@ Build out programmatic bulk CSV parsing tools to process massive batches of asse
 
 ## Demo
 
-![SmartCert Dashboard](./client/assets/dashboard.png)
+![SmartCert Dashboard](client/assets/dashboard.png)
 
 
