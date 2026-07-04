@@ -1,102 +1,236 @@
+/* --- Global Reset & Background Layout --- */
 body {
-  font-family: Arial, sans-serif;
-  background-color: black;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background: radial-gradient(circle at 50% 0%, #1e1b4b 0%, #0f172a 70%);
+  color: #f8fafc;
   margin: 0;
-  padding: 20px;
+  padding: 30px;
+  min-height: 100vh;
 }
 
-h1 {
-  position: relative; /* Position relative for the pseudo-element */
-  text-align: center;
-  color: rgb(8, 8, 8); /* Color of the text */
-  font-size: 48px; /* Adjust font size as needed */
-  z-index: 2; /* Ensure text is above the background */
-}
-
-h1.nameplate::before {
-  content: ""; /* Create an empty pseudo-element */
-  position: absolute;
-  top: 50%; /* Center it vertically */
-  left: 50%; /* Center it horizontally */
-  transform: translate(-50%, -50%); /* Adjust position */
-  width: 100%; /* Full width */
-  height: 100%; /* Full height */
-  background-color: burlywood; /* Nameplate color */
-  border-radius: 40px; /* Round the corners */
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5); /* Shadow effect */
-  z-index: -1; /* Place it behind the text */
-}
-
-p {
-  font-size: 80px;
-  color: rgb(4, 4, 4);
-  text-align: center;
-  
-}
-
+/* --- Header Branding Section --- */
 h1.nameplate {
-  padding: 20px;
-  background: rgba(0, 0, 0, 0.3);
-  border-radius: 10px;
+  position: relative;
+  text-align: center;
+  color: #ffffff; 
+  font-size: 38px;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  z-index: 2;
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 16px 32px;
+  background: rgba(99, 102, 241, 0.1); 
+  border: 1px solid rgba(99, 102, 241, 0.3);
+  border-radius: 16px;
+  backdrop-filter: blur(8px);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
 }
 
-img {
-  transition: transform 0.3s;
-  max-width: 100%;
+/* Removes the old bulky burlywood background block entirely */
+h1.nameplate::before {
+  display: none;
 }
 
-img:hover {
-  transform: scale(1.1);
+/* --- Subtext / Description Phrasing --- */
+p {
+  font-size: 16px;
+  color: #94a3b8;
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto 30px auto;
+  line-height: 1.6;
 }
 
+/* --- Center Dashboard Control Panel --- */
 .function-container {
   display: flex;
   flex-direction: column;
-  align-items: center; /* Center align buttons */
+  align-items: center;
   justify-content: center;
-  margin: 20px;
-  padding: 20px;
-  background: rgba(255, 255, 255, 0.1);
-  backdrop-filter: blur(10px);
-  border-radius: 10px;
-  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+  margin: 20px auto;
+  padding: 30px;
+  background: rgba(30, 41, 59, 0.4);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(16px);
+  border-radius: 20px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.3);
+  max-width: 320px;
+  z-index: 5;
 }
 
+/* --- Modern Interactive Tech Action Buttons --- */
 .function-button {
-  background-color: transparent;
-  color: burlywood;
-  border: 1px solid burlywood;
-  border-radius: 4px;
-  padding: 10px 15px;
+  background: linear-gradient(135deg, rgba(99, 102, 241, 0.1) 0%, rgba(79, 70, 229, 0.05) 100%);
+  color: #6366f1; /* Vibrant Indigo Accent */
+  border: 1px solid rgba(99, 102, 241, 0.4);
+  border-radius: 10px;
+  padding: 12px 20px;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.2px;
   cursor: pointer;
-  transition: background-color 0.3s, color 0.3s;
-  width: 200px; /* Fixed width for uniform button size */
+  transition: all 0.3s ease;
+  width: 240px; 
   text-align: center;
-  margin-bottom: 10px; /* Space between buttons */
+  margin-bottom: 12px;
+}
+
+.function-button:last-child {
+  margin-bottom: 0;
 }
 
 .function-button:hover {
-  background-color: burlywood;
-  color: black;
+  background: linear-gradient(135deg, #6366f1 0%, #4f46e5 100%);
+  color: #ffffff;
+  box-shadow: 0 0 20px rgba(99, 102, 241, 0.4);
+  transform: translateY(-2px);
+  border-color: #6366f1;
 }
 
+/* --- Structural Containers --- */
 .main-container {
   display: flex;
   align-items: center;
   justify-content: center;
-  margin: 20px 0;
+  gap: 40px;
+  margin: 40px 0;
+  flex-wrap: wrap; /* Keeps layout responsive */
 }
 
-.side-image {
-  width: 500px;
-  height: auto;
-  margin: 0 10px;
+/* --- Left Widget: Blockchain Node Monitor Animation --- */
+.blockchain-node-monitor {
+  position: relative;
+  width: 320px;
+  height: 320px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: rgba(15, 23, 42, 0.4);
+  border: 1px solid rgba(99, 102, 241, 0.15);
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
 }
 
+.pulsing-core {
+  width: 24px;
+  height: 24px;
+  background: #6366f1;
+  border-radius: 50%;
+  box-shadow: 0 0 30px #6366f1;
+  animation: corePulse 2s infinite alternate ease-in-out;
+}
+
+.orbit-ring {
+  position: absolute;
+  border: 1px dashed rgba(99, 102, 241, 0.3);
+  border-radius: 50%;
+  animation: spinOrbit linear infinite;
+}
+
+.ring-1 {
+  width: 120px;
+  height: 120px;
+  animation-duration: 8s;
+}
+
+.ring-2 {
+  width: 200px;
+  height: 200px;
+  animation-duration: 15s;
+  animation-direction: reverse;
+}
+
+.node-status-text, .ledger-status-text {
+  position: absolute;
+  bottom: 20px;
+  font-family: monospace;
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: #64748b;
+}
+
+/* --- Right Widget: Secure Ledger Status Core Animation --- */
+.ledger-status-core {
+  position: relative;
+  width: 320px;
+  height: 320px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: rgba(15, 23, 42, 0.4);
+  border: 1px solid rgba(16, 185, 129, 0.15);
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+}
+
+.secure-shield {
+  width: 60px;
+  height: 60px;
+  background: rgba(16, 185, 129, 0.1);
+  border: 2px solid #10b981;
+  border-radius: 12px;
+  box-shadow: 0 0 25px rgba(16, 185, 129, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: shieldFloat 4s infinite ease-in-out;
+}
+
+.lock-bar {
+  width: 16px;
+  height: 16px;
+  border: 2px solid #10b981;
+  border-bottom: none;
+  border-radius: 8px 8px 0 0;
+  transform: translateY(-8px);
+}
+
+.data-stream-line {
+  position: absolute;
+  width: 80px;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #10b981, transparent);
+  animation: streamMove 3s infinite linear;
+}
+
+.line-a { top: 30%; left: -80px; animation-delay: 0s; }
+.line-b { top: 65%; left: -80px; animation-delay: 1.5s; }
+
+/* --- Keyframe Animations --- */
+@keyframes corePulse {
+  0% { transform: scale(0.9); box-shadow: 0 0 15px rgba(99, 102, 241, 0.4); }
+  100% { transform: scale(1.2); box-shadow: 0 0 35px rgba(99, 102, 241, 0.8); }
+}
+
+@keyframes spinOrbit {
+  100% { transform: rotate(360deg); }
+}
+
+@keyframes shieldFloat {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); box-shadow: 0 10px 30px rgba(16, 185, 129, 0.3); }
+}
+
+@keyframes streamMove {
+  0% { left: -80px; opacity: 0; }
+  10% { opacity: 1; }
+  90% { opacity: 1; }
+  100% { left: 100%; opacity: 0; }
+}
+
+/* --- Glassmorphic Layout Forms (Generate/Verify Sections) --- */
 .glass-container {
-  background: rgba(255, 255, 255, 0.3);
-  border-radius: 15px;
-  backdrop-filter: blur(10px);
-  padding: 20px;
-  margin: 20px;
+  background: rgba(15, 23, 42, 0.6);
+  border: 1px solid rgba(16, 185, 129, 0.2); /* Emerald Green Accents */
+  border-radius: 24px;
+  backdrop-filter: blur(20px);
+  padding: 35px;
+  margin: 30px auto;
+  max-width: 550px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
 }

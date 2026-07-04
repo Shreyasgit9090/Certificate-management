@@ -8,7 +8,14 @@ const VerifyCertificate = () => {
     const [status, setStatus] = useState("");
 
     const verifyCertificate = async () => {
-        const { certificateContract } = await getBlockchain();
+        const blockchain = await getBlockchain();
+
+        if (!blockchain || !blockchain.certificateContract) {
+            alert("Please unlock MetaMask and ensure you are connected to the Hardhat Localhost network!");
+            return; 
+        }
+
+        const { certificateContract } = blockchain;
         try {
             // Check if the hash is a valid hex string of 64 characters (without "0x")
             if (!/^[0-9a-fA-F]{64}$/.test(hash)) {

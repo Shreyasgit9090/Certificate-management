@@ -1,9 +1,9 @@
 {
   "_format": "hh-sol-cache-2",
   "files": {
-    "C:\\Users\\batuk\\certifusion\\backend\\contracts\\Certificate.sol": {
-      "lastModificationDate": 1730528987717,
-      "contentHash": "e888f87ffcf50817310fb0321a3c6e90",
+    "C:\\Shreyas G\\Projects\\Decentralized-Certificate-generation\\backend\\contracts\\Certificate.sol": {
+      "lastModificationDate": 1783174754009,
+      "contentHash": "2296370a71a6be6c608fe41b35f5cec5",
       "sourceName": "contracts/Certificate.sol",
       "solcConfig": {
         "version": "0.8.27",
